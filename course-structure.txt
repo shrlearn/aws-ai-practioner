@@ -1,0 +1,9 @@
+Prepare for AWS AI practitioner exam - AIF-C01
+
+20 AWS AI services are covered in this course. 
+
+This course is :
+    - inteded for IT professionals who want to learn about AI
+    - A deep dive on AI services offered by AWS
+    - inteded to help you pass a techinal certification administered by AWS
+
